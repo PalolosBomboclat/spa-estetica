@@ -1,0 +1,29 @@
+$color-background: #f4f1ea;
+$color-surface: #ffffff;
+$color-secondary: #b8c7b0;
+$color-primary: #7f9a8c;
+$color-primary-dark: #4f665c;
+$color-text: #25332d;
+$color-muted: #66736d;
+$color-error: #a23b3b;
+$color-success: #3f7652;
+$font-heading: "Eiosaka", "Playfair Display", Georgia, serif;
+$font-body: "Hind", Arial, Helvetica, sans-serif;
+$font-icons: "Brilliance Spa Dingbat", sans-serif;
+$shadow-soft: 0 0.75rem 2rem rgba(48,68,59,.12);
+$radius-small: .75rem;
+$radius-medium: 1.25rem;
+$radius-pill: 999px;
+$transition-base: 250ms ease;
+$breakpoint-tablet: 48rem;
+$breakpoint-desktop: 64rem;
+$breakpoint-large: 80rem;
+
+:root{
+  --color-bg:#f4f1ea;--color-surface:#fff;--color-secondary:#b8c7b0;--color-primary:#7f9a8c;
+  --color-primary-dark:#4f665c;--color-text:#25332d;--color-muted:#66736d;--color-error:#a23b3b;
+  --color-success:#3f7652;--font-heading:"Eiosaka","Playfair Display",Georgia,serif;
+  --font-body:"Hind",Arial,Helvetica,sans-serif;--shadow-soft:0 .75rem 2rem rgba(48,68,59,.12);
+  --shadow-strong:0 1.2rem 3rem rgba(37,51,45,.19);--radius-sm:.75rem;--radius-md:1.25rem;
+  --radius-lg:2rem;--radius-pill:999px;--transition:250ms ease
+}

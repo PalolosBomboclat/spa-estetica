@@ -1,0 +1,13 @@
+.venue{background:#fff}
+
+.venue__grid{display:grid;align-items:center;gap:clamp(2.5rem,6vw,5rem)}
+
+.venue__content h2{margin-bottom:1rem}
+
+.venue__content>p:not(.eyebrow){margin-bottom:1.5rem;color:var(--color-muted)}
+
+.venue__video-wrap{position:relative}
+
+.venue__video-wrap::before{position:absolute;right:-.8rem;bottom:-.8rem;z-index:0;width:55%;height:55%;border-radius:var(--radius-lg);background:var(--color-secondary);content:""}
+
+.venue__video{position:relative;z-index:1;width:100%;aspect-ratio:16/10;border-radius:var(--radius-md);box-shadow:var(--shadow-strong);object-fit:cover}

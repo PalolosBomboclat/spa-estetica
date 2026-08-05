@@ -1,0 +1,12 @@
+{
+  "name": "serenidad-spa",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "sass": "sass --watch scss/styles.scss css/styles.css",
+    "sass:build": "sass scss/styles.scss css/styles.css --style=expanded --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.89.0"
+  }
+}

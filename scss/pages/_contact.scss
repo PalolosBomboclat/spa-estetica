@@ -1,0 +1,40 @@
+.contact-info__item{padding:1rem 0;border-bottom:1px solid #e1e7e3}
+
+.contact-info__item h3{margin-bottom:.35rem;font-family:var(--font-body);font-size:1rem}
+
+.contact-info__item p{color:var(--color-muted)}
+
+.contact-info>.button{margin-top:1.3rem}
+
+.map-placeholder{display:grid;place-items:center;min-height:22rem;margin-top:2rem;border:1px dashed var(--color-primary);border-radius:var(--radius-md);background:linear-gradient(135deg,rgba(184,199,176,.5),rgba(127,154,140,.18));text-align:center}
+
+.map-placeholder div{max-width:30rem;padding:2rem}
+
+.map-placeholder span{font-size:3rem;color:var(--color-primary-dark)}
+
+.map-placeholder h2{margin:.4rem 0 .7rem;font-size:2rem}
+
+.map-placeholder p{color:var(--color-muted)}
+
+.location-map {
+  padding-block: clamp(4rem, 8vw, 7rem);
+  background-color: var(--color-background);
+}
+
+.map-embed {
+  position: relative;
+  width: 100%;
+  min-height: 24rem;
+  margin-top: 2rem;
+  overflow: hidden;
+  border: 1px solid rgba(79, 102, 92, 0.2);
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-soft);
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: clamp(24rem, 55vw, 34rem);
+    border: 0;
+  }
+}

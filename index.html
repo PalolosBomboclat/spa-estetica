@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Centro de estética y masajes enfocado en relajación, bienestar y cuidado personal.">
+  <meta name="theme-color" content="#4f665c">
+  <title>Serenidad Spa | Estética, bienestar y masajes</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head><body class="page page--home">
+<a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navegación principal" data-navbar>
+    <a class="navbar__logo" href="index.html" aria-label="Serenidad Spa, ir al inicio">
+      <img src="assets/images/logo-spa.png" alt="" width="172" height="44">
+    </a>
+    <button class="navbar__toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú" data-menu-toggle>
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar__menu" id="menu-principal" data-menu>
+      <li class="navbar__item"><a class="navbar__link navbar__link--active" href="index.html" aria-current="page">Inicio</a></li><li class="navbar__item"><a class="navbar__link" href="citas.html">Citas</a></li><li class="navbar__item"><a class="navbar__link" href="contacto.html">Contacto</a></li><li class="navbar__item"><a class="navbar__link" href="nosotros.html">Nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="contenido-principal">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__content container">
+      <p class="eyebrow">Bienestar que se siente</p>
+      <h1 id="hero-title">Regálate un momento de serenidad</h1>
+      <p>Masajes y tratamientos diseñados para ayudarte a descansar, liberar tensiones y recuperar tu equilibrio.</p>
+      <a class="button button--primary button--large" href="citas.html">Agendar cita</a>
+    </div>
+  </section>
+
+  <section class="section services" id="servicios" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Nuestros servicios</p>
+        <h2 id="services-title">Elige la experiencia ideal para ti</h2>
+        <p>Cada sesión puede adaptarse a tus necesidades. Los precios y duraciones son ejemplos editables.</p>
+      </div>
+      <div class="services__grid">
+        <article class="service-card">
+          <div class="service-card__media"><img src="assets/images/masaje-relajante.svg" alt="Ambiente cálido preparado para un masaje relajante" width="640" height="420"></div>
+          <div class="service-card__body">
+            <h3>Masaje relajante</h3>
+            <p>Sesión suave orientada a disminuir la tensión y favorecer el descanso físico y mental.</p>
+          </div>
+          <div class="service-card__footer">
+            <div><span class="service-card__price">₡25 000</span><span class="service-card__duration">60 minutos</span></div>
+            <a class="button button--secondary" href="citas.html?servicio=relajante">Adquirir servicio</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__media"><img src="assets/images/masaje-descontracturante.svg" alt="Preparación profesional para masaje descontracturante" width="640" height="420" loading="lazy"></div>
+          <div class="service-card__body">
+            <h3>Masaje descontracturante</h3>
+            <p>Masaje de mayor intensidad para trabajar zonas con tensión muscular y recuperar movilidad.</p>
+          </div>
+          <div class="service-card__footer">
+            <div><span class="service-card__price">₡30 000</span><span class="service-card__duration">60 minutos</span></div>
+            <a class="button button--secondary" href="citas.html?servicio=descontracturante">Adquirir servicio</a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__media"><img src="assets/images/piedras-calientes.svg" alt="Piedras calientes y elementos naturales para masaje" width="640" height="420" loading="lazy"></div>
+          <div class="service-card__body">
+            <h3>Masaje con piedras calientes</h3>
+            <p>Combinación de masaje y calor para crear una experiencia profunda de relajación y descanso.</p>
+          </div>
+          <div class="service-card__footer">
+            <div><span class="service-card__price">₡38 000</span><span class="service-card__duration">90 minutos</span></div>
+            <a class="button button--secondary" href="citas.html?servicio=piedras-calientes">Adquirir servicio</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section venue" aria-labelledby="venue-title">
+    <div class="container venue__grid">
+      <div class="venue__content">
+        <p class="eyebrow">Nuestro espacio</p>
+        <h2 id="venue-title">Conoce nuestro local</h2>
+        <p>Un ambiente sereno, limpio y cuidadosamente preparado para que puedas desconectarte del ruido cotidiano.</p>
+        <ul class="feature-list">
+          <li>Cabinas privadas y cómodas</li>
+          <li>Ambiente climatizado y relajante</li>
+          <li>Atención personalizada</li>
+        </ul>
+        <a class="button button--outline" href="nosotros.html">Conocer más</a>
+      </div>
+      <div class="venue__video-wrap">
+        <video class="venue__video" autoplay muted loop playsinline preload="metadata" poster="assets/images/local-poster.png" data-ambient-video aria-label="Video de demostración del ambiente del local">
+          <source src="assets/videos/local-spa.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video. Puedes conocer nuestro espacio en la página Nosotros.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-band" aria-labelledby="cta-title">
+    <div class="container cta-band__content">
+      <div><p class="eyebrow">Tu bienestar puede comenzar hoy</p><h2 id="cta-title">Reserva un espacio para ti</h2></div>
+      <a class="button button--light button--large" href="citas.html">Agendar ahora</a>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer__grid">
+    <section class="footer__brand" aria-labelledby="footer-brand-title">
+      <img src="assets/images/logo-spa-light.svg" alt="Serenidad Spa" width="200" height="52">
+      <h2 class="sr-only" id="footer-brand-title">Serenidad Spa</h2>
+      <p>Un espacio creado para reconectar con tu bienestar, tu calma y tu equilibrio.</p>
+    </section>
+
+    <section class="footer__social" aria-labelledby="social-title">
+      <h2 id="social-title">Conecta con nosotros</h2>
+      <ul class="social-list">
+        <li><a href="https://www.facebook.com/lui.hr.52" target="_blank" rel="noopener noreferrer" aria-label="Visitar Facebook de Serenidad Spa"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 8h3V4.5A19 19 0 0 0 14.4 4C11.8 4 10 5.6 10 8.5V11H7v4h3v7h4v-7h3.2l.5-4H14V8.7c0-.8.2-1.3 1-1.3H17V4.1"/></svg><span>Facebook</span></a></li>
+        <li><a href="https://www.instagram.com/soy_lui01/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Instagram de Serenidad Spa"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5ZM17.7 6a1.1 1.1 0 1 1-1.1 1.1A1.1 1.1 0 0 1 17.7 6Z"/></svg><span>Instagram</span></a></li>
+        <li><a href="https://wa.me/50661449411" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 3.5A11.7 11.7 0 0 0 2.1 17.6L.5 23.5l6.1-1.6A11.7 11.7 0 0 0 20.5 3.5ZM12 21a9.6 9.6 0 0 1-4.9-1.3l-.4-.2-3.6.9 1-3.5-.2-.4A9.6 9.6 0 1 1 12 21Zm5.3-7.2c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.2-.8.9-1 1.1-.4.2-.7.1a7.8 7.8 0 0 1-2.3-1.4 8.6 8.6 0 0 1-1.6-2c-.2-.3 0-.5.1-.7l.5-.6a.7.7 0 0 0 .1-.7c-.1-.2-.7-1.7-.9-2.3-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4A3.7 3.7 0 0 0 5.5 9a6.4 6.4 0 0 0 1.3 3.3 14.6 14.6 0 0 0 5.6 5 6.5 6.5 0 0 0 3.9.8 3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.2-.3-.2-.6-.3Z"/></svg><span>WhatsApp</span></a></li>
+        <li><a href="https://tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="Visitar TikTok de Serenidad Spa"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 3c.4 2.3 1.7 3.7 4 4v3a8 8 0 0 1-4-1.1V15a6 6 0 1 1-6-6h1v3a3 3 0 1 0 2 2.8V3h3Z"/></svg><span>TikTok</span></a></li>
+      </ul>
+    </section>
+
+    <section class="footer__newsletter" aria-labelledby="newsletter-title">
+      <h2 id="newsletter-title">Recibe promociones</h2>
+      <p>Suscríbete para conocer nuevos servicios, horarios y beneficios especiales.</p>
+      <form class="newsletter-form" novalidate data-newsletter-form>
+        <div class="form-field">
+          <label for="newsletter-email">Correo electrónico</label>
+          <div class="newsletter-form__row">
+            <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="correo@ejemplo.com" required aria-describedby="newsletter-email-error">
+            <button class="button button--light" type="submit">Suscribirme</button>
+          </div>
+          <span class="form-error" id="newsletter-email-error" data-error-for="newsletter-email"></span>
+        </div>
+        <label class="checkbox-field">
+          <input type="checkbox" name="privacy" required>
+          <span>Acepto la <a href="politica-privacidad.html">política de privacidad</a>.</span>
+        </label>
+        <p class="form-status" aria-live="polite" data-form-status></p>
+      </form>
+    </section>
+  </div>
+  <div class="container footer__bottom">
+    <p>© <span data-current-year></span> Serenidad Spa. Todos los derechos reservados.</p>
+    <div class="footer__legal">
+      <a href="politica-privacidad.html">Política de privacidad</a>
+      <a href="terminos.html">Términos y condiciones</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

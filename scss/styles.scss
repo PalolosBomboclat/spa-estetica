@@ -1,0 +1,28 @@
+@use "abstracts/variables";
+@use "abstracts/mixins";
+@use "abstracts/functions";
+@use "base/reset";
+@use "base/typography";
+@use "base/global";
+@use "components/buttons";
+@use "components/cards";
+@use "components/forms";
+@use "components/navbar";
+@use "layout/hero";
+@use "layout/services";
+@use "layout/video";
+@use "layout/footer";
+@use "pages/home";
+@use "pages/appointments";
+@use "pages/contact";
+@use "pages/about";
+
+@media (min-width:48rem){.navbar{top:1rem;padding:.45rem .6rem .45rem 1rem}.navbar__toggle{display:none}.navbar__menu{position:static;display:flex;gap:.2rem;padding:0;border:0;background:transparent;box-shadow:none;opacity:1;visibility:visible;transform:none}.navbar__link{padding:.7rem 1rem}.services__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.services__grid .service-card:last-child{grid-column:1/-1;max-width:calc(50% - .625rem);justify-self:center}.venue__grid,.story__grid{grid-template-columns:1fr 1.08fr}.cta-band__content{flex-direction:row;align-items:center}.appointment-layout,.contact-layout{grid-template-columns:minmax(0,1.55fr) minmax(17rem,.75fr)}.form-grid--two{grid-template-columns:repeat(2,minmax(0,1fr))}.form-field--full{grid-column:1/-1}.values-grid,.team-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.footer__grid{grid-template-columns:1fr 1fr}.footer__newsletter{grid-column:1/-1}.newsletter-form__row{grid-template-columns:minmax(0,1fr) auto}.footer__bottom{flex-direction:row;justify-content:space-between;align-items:center}}
+
+@media (min-width:64rem){.services__grid{grid-template-columns:repeat(3,minmax(0,1fr))}.services__grid .service-card:last-child{grid-column:auto;max-width:none}.footer__grid{grid-template-columns:1fr 1fr 1.25fr}.footer__newsletter{grid-column:auto}}
+
+@media (max-width:30rem){.service-card__footer{align-items:stretch}.service-card__footer .button{width:100%}.social-list{grid-template-columns:1fr}}
+
+@media (hover:none){.hero::before{transform:none;background:linear-gradient(180deg,rgba(37,51,45,.06),rgba(37,51,45,.32))}}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

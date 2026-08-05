@@ -1,0 +1,6 @@
+@use "variables" as *;
+
+@mixin tablet { @media (min-width: $breakpoint-tablet) { @content; } }
+@mixin desktop { @media (min-width: $breakpoint-desktop) { @content; } }
+@mixin large { @media (min-width: $breakpoint-large) { @content; } }
+@mixin focus-ring { outline: 3px solid rgba($color-primary, .45); outline-offset: 3px; }
